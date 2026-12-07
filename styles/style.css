@@ -235,6 +235,293 @@ button:focus-visible {
     line-height: 1.8;
 }
 
+.social-work-section {
+    padding: clamp(4rem, 8vw, 7rem) 0;
+    background: #202321;
+}
+
+.social-work-intro {
+    max-width: 720px;
+    margin: 0 auto 3rem;
+    text-align: center;
+}
+
+.social-work-eyebrow {
+    margin-bottom: 0.75rem;
+    color: var(--color-accent);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.social-work-intro h2 {
+    margin-bottom: 1rem;
+}
+
+.social-work-intro > p:last-child {
+    margin: 0;
+    color: var(--color-muted);
+    line-height: 1.75;
+}
+
+.social-work-card {
+    display: flex;
+    height: 100%;
+    overflow: hidden;
+    flex-direction: column;
+    border: 1px solid #3b403d;
+    border-radius: 6px;
+    background: var(--color-surface);
+}
+
+.social-post-preview {
+    padding: 1rem;
+    color: #141615;
+}
+
+.social-post-preview img {
+    max-width: 100%;
+    border: 0;
+}
+
+.preview-video-poster {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: clamp(250px, 32vw, 360px);
+    margin: 0.85rem auto;
+    background: #171a18;
+    object-fit: contain;
+}
+
+.preview-carousel-frame {
+    display: grid;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    aspect-ratio: 4 / 5;
+    margin: 0.85rem 0;
+    overflow: hidden;
+    place-items: center;
+    background: #e88769;
+}
+
+.preview-carousel-frame img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.campaign-carousel {
+    margin: 0.85rem 0;
+}
+
+.campaign-carousel-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+    color: #141615;
+    font-size: 0.68rem;
+    font-weight: 700;
+}
+
+.campaign-carousel-button {
+    display: grid;
+    width: 2rem;
+    aspect-ratio: 1;
+    place-items: center;
+    border: 1px solid rgba(20, 22, 21, 0.45);
+    border-radius: 50%;
+    background: transparent;
+    color: #141615;
+    cursor: pointer;
+}
+
+.campaign-carousel-button:hover {
+    background: #141615;
+    color: #fff;
+}
+
+.campaign-carousel-button:disabled {
+    cursor: default;
+    opacity: 0.45;
+}
+
+.campaign-carousel-track {
+    display: flex;
+    overflow-x: auto;
+    border-radius: 4px;
+    scroll-snap-type: x mandatory;
+    scrollbar-color: #141615 rgba(20, 22, 21, 0.15);
+    scrollbar-width: thin;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+}
+
+.campaign-carousel-track:focus-visible {
+    outline: 3px solid #141615;
+    outline-offset: 3px;
+}
+
+.campaign-carousel-slide {
+    width: 100%;
+    flex: 0 0 100%;
+    margin: 0;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    scroll-snap-align: start;
+}
+
+.campaign-carousel-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.preview-coral {
+    --preview-color: #e88769;
+    background: #e88769;
+}
+
+.preview-teal {
+    --preview-color: #83c8bd;
+    background: #83c8bd;
+}
+
+.preview-lime {
+    --preview-color: #d3ce83;
+    background: #d3ce83;
+}
+
+.preview-topline,
+.preview-account {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+.preview-status {
+    padding: 0.25rem 0.45rem;
+    border: 1px solid rgba(20, 22, 21, 0.45);
+    border-radius: 3px;
+    font-size: 0.6rem;
+}
+
+.preview-artwork {
+    display: flex;
+    min-height: 210px;
+    margin: 0.85rem 0;
+    padding: 1.25rem;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #171a18;
+    color: #fff;
+}
+
+.preview-artwork-label {
+    color: var(--preview-color);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.preview-artwork strong {
+    max-width: 14rem;
+    font-family: var(--font-heading);
+    font-size: 1.65rem;
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+}
+
+.preview-artwork > span:last-child {
+    color: #c1c6c2;
+    font-size: 0.72rem;
+}
+
+.preview-account {
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+.social-work-card-body {
+    display: flex;
+    flex: 1;
+    padding: 1.4rem;
+    flex-direction: column;
+}
+
+.social-work-brand {
+    margin-bottom: 0.55rem;
+    color: var(--color-accent);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+}
+
+.social-work-card h3 {
+    margin: 0 0 0.65rem;
+    padding: 0;
+    font-size: 1.2rem;
+}
+
+.social-work-description {
+    margin-bottom: 1rem;
+    color: var(--color-muted);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.social-work-details {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0 0 1rem;
+}
+
+.social-work-details dt {
+    color: var(--color-muted);
+    font-size: 0.72rem;
+    font-weight: 500;
+}
+
+.social-work-details dd {
+    margin: 0.15rem 0 0;
+    font-size: 0.85rem;
+}
+
+.social-work-credit {
+    margin: auto 0 0.65rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid #424744;
+    color: var(--color-muted);
+    font-size: 0.72rem;
+    line-height: 1.5;
+}
+
+.social-work-link {
+    margin: 0;
+    color: var(--color-accent);
+    font-size: 0.75rem;
+}
+
+.social-work-note {
+    margin: 1.5rem 0 0;
+    color: var(--color-muted);
+    font-size: 0.75rem;
+    text-align: center;
+}
+
 @media (prefers-reduced-motion: reduce) {
     .about-section::before {
         opacity: 0.58;
@@ -384,6 +671,22 @@ footer p {
     color: var(--color-text);
 }
 
+.home-cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.home-cta .btn-outline-primary:hover,
+.home-cta .btn-outline-primary:focus-visible {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: #141615;
+}
+
 .display-4 {
     font-family: var(--font-heading);
     line-height: 1.2;
@@ -424,11 +727,8 @@ section {
         overflow-wrap: break-word;
     }
 
-    #home .btn-primary {
-        display: block;
-        width: fit-content;
-        margin-right: auto;
-        margin-left: auto;
+    .home-cta {
+        flex-direction: column;
     }
 
     h2 {
